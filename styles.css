@@ -854,6 +854,14 @@ a.feed-item:hover {
   letter-spacing: -0.03em;
 }
 
+.article-body h3 {
+  margin: 1.75rem 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
 .article-body p,
 .article-body li {
   color: var(--gray-700);
@@ -873,6 +881,37 @@ a.feed-item:hover {
 
 .article-body li {
   margin-bottom: 0.4rem;
+}
+
+.article-body blockquote {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 0 0.75rem 1.1rem;
+  border-left: 3px solid var(--gray-300);
+}
+
+.article-body blockquote p {
+  margin: 0;
+  font-style: italic;
+  color: var(--gray-600);
+}
+
+.article-note {
+  margin: 1.5rem 0 1.75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--gray-200);
+  background: var(--gray-50);
+}
+
+.article-note p {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--gray-600);
+}
+
+.article-faq {
+  margin-top: 2.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--gray-200);
 }
 
 .article-body .article-cta {
